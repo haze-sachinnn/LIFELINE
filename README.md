@@ -1,19 +1,27 @@
- <div align="center">
 
-<img src="logo.png" alt="LIFELINE Logo" width="180">
+<div align="center">
 
-# LIFELINE
+<img src="logo.png" width="150" alt="LIFELINE Logo">
 
-### Your app. Your experience. Your world.
+# L I F E L I N E
 
-**A Flutter-based Android Application**
+### A little application. A meaningful experience.
 
-![Platform](https://img.shields.io/badge/Platform-Android-green?style=for-the-badge&logo=android)
-![Flutter](https://img.shields.io/badge/Built%20with-Flutter-blue?style=for-the-badge&logo=flutter)
-![Version](https://img.shields.io/badge/Version-1.0.0-purple?style=for-the-badge)
-![Build](https://img.shields.io/badge/Build-Debug-orange?style=for-the-badge)
+**An Android application built with Flutter.**
 
-[**Download APK**](https://github.com/haze-sachinnn/LIFELINE/releases/latest) · [View Releases](https://github.com/haze-sachinnn/LIFELINE/releases)
+<br>
+
+[![Platform](https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/)
+[![Flutter](https://img.shields.io/badge/Built%20with-Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)](https://flutter.dev/)
+[![Version](https://img.shields.io/badge/Version-1.0.0-00C9A7?style=for-the-badge)](https://github.com/haze-sachinnn/LIFELINE/releases)
+
+<br>
+
+<a href="https://github.com/haze-sachinnn/LIFELINE/releases/tag/v1.0.0">
+<img src="https://img.shields.io/badge/DOWNLOAD%20FOR%20ANDROID-00C9A7?style=for-the-badge&logo=android&logoColor=white" alt="Download APK">
+</a>
+
+<br>
 
 </div>
 
@@ -21,99 +29,112 @@
 
 ## About LIFELINE
 
-LIFELINE is an Android application built using Flutter.
+LIFELINE is an Android application developed using Flutter.
 
-This repository serves as the official project page for LIFELINE, featuring its Android build, branding assets, version information and future updates.
+This repository serves as the official project page for LIFELINE, featuring its identity, application information, version history and downloadable Android builds.
 
-## Download LIFELINE
+The project is developed independently by **haze.sachinnn**.
+
+---
+
+## Download
 
 <div align="center">
 
-### Get the Android App
+### LIFELINE v1.0.0
 
-**LIFELINE v1.0.0**
+Your first look at LIFELINE starts here.
 
-[⬇️ DOWNLOAD FOR ANDROID](https://github.com/haze-sachinnn/LIFELINE/releases/latest)
+[**Download APK →**](https://github.com/haze-sachinnn/LIFELINE/releases/tag/v1.0.0)
 
 </div>
 
-### Installation
+**Installation information**
 
 1. Open the Releases page.
-2. Download `LIFELINE-debug7.apk`.
-3. Open the downloaded APK on your Android device.
+2. Find `LIFELINE-debug7.apk` under Assets.
+3. Download the APK on your Android device.
 4. Follow Android's installation instructions.
 
-> **Note:** This is a debug build intended for testing, not a production-ready signed release.
+> **Build information:** The currently published APK is a debug build intended for testing, not a production-ready signed release. Only install applications from sources you trust.
+
+---
 
 ## Project Details
 
 | Information | Details |
 |---|---|
-| App Name | LIFELINE |
+| Application | LIFELINE |
 | Platform | Android |
 | Framework | Flutter |
-| Language | Dart |
-| Package | APK |
-| Version | 1.0.0 |
+| Programming Language | Dart |
+| Package Format | APK |
+| Current Version | 1.0.0 |
 | Build Type | Debug |
 | Developer | haze.sachinnn |
 
-## Screenshots
+---
 
-App screenshots will be added here as the project documentation expands.
-
-## Branding
+## Visual Identity
 
 <div align="center">
 
-<img src="logo.png" alt="LIFELINE Logo" width="150">
+<img src="logo.png" width="180" alt="LIFELINE Logo">
 
-**LIFELINE — Official Branding**
+<br>
+
+*Designed to be remembered.*
 
 </div>
+
+---
+
+## Technology
+
+- **Flutter** — Cross-platform application framework.
+- **Dart** — Application programming language.
+- **Android** — Current published platform.
+
+---
 
 ## Repository Structure
 
 ```text
 LIFELINE/
 │
-├── README.md
 ├── logo.png
-└── logo-mark.png
+├── logo-mark.png
+└── README.md
 ```
 
-## Technology
+The Android APK is distributed separately through GitHub Releases.
 
-- Flutter — Cross-platform application framework
-- Dart — Programming language
-- Android — Target platform
-- GitHub — Project hosting and releases
+---
+
+## Version History
+
+| Version | Release |
+|---|---|
+| v1.0.0 | First published Android build |
+
+---
 
 ## Developer
 
 <div align="center">
 
-<img src="logo-mark.png" width="90" alt="Developer logo">
+<img src="logo-mark.png" width="85" alt="Developer Mark">
 
 ### haze.sachinnn
 
-**Developer | Creator | Tech Enthusiast**
-
-Building things that make a difference. 🚀
+Independent Developer
 
 [GitHub Profile](https://github.com/haze-sachinnn)
 
-</div>
-
 ---
 
-<div align="center">
+**LIFELINE**
 
-**LIFELINE v1.0.0**
-
-*Designed with purpose. Built with passion.*
-
-© 2026 haze.sachinnn
+*Built with dedication.*
 
 </div>
